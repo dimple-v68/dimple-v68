@@ -8,7 +8,7 @@ Here are some ideas to get you started:
 - 🔭 I’m currently working on Learning Data Engineering
 - 🌱 I’m currently learning SQL,PYTHON & ETL
 - 👯 I’m looking to collaborate on related project
-- list of projects -
+- list of projects - []
 - 📫 How to reach me: dimplev68@gmail.com
 - 😄 Pronouns: She/her
 -->
